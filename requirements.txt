@@ -1,0 +1,37 @@
+# Audio
+yt-dlp
+pydub
+
+# Speech-to-Text
+openai-whisper==20231117
+torch
+torchaudio
+
+# Translation
+deep-translator
+
+# LangChain + LLM
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+mistralai
+
+# RAG
+chromadb
+sentence-transformers
+langchain-huggingface
+huggingface-hub
+
+# UI
+streamlit
+streamlit-extras
+
+# PDF
+reportlab
+
+# Utilities
+python-dotenv
+numpy
+requests
+tqdm
